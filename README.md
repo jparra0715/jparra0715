@@ -38,7 +38,7 @@ Actualmente estoy profundizando en:
 ---
 
 ## 💡 Sobre mí
-Como Senior Infrastructure Specialist, mi día a día es mantener la resiliencia de los sistemas. Este espacio es mi **"Sandbox"**, donde aplico metodologías SRE para hacer que la infraestructura sea más eficiente y segura.
+Como Infrastructure Specialist, mi día a día es mantener la resiliencia de los sistemas. Este espacio es mi **"Sandbox"**, donde aplico metodologías SRE para hacer que la infraestructura sea más eficiente y segura.
 
 ---
 *Construyendo soluciones sólidas, un commit a la vez.*
