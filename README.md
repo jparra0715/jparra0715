@@ -1,62 +1,70 @@
-\# Jaime Parra
+\# 👋 Hola, soy Jaime Parra
 
 
 
-\## Infrastructure Engineer | Azure | Linux | Kubernetes | Automation
+\## Ingeniero de Infraestructura | Azure | Linux | Kubernetes | Automatización
 
 
 
-Infrastructure Engineer with hands-on experience operating, monitoring and automating enterprise environments across on-premises and cloud platforms.
+Profesional de infraestructura con experiencia en administración, monitoreo y automatización de entornos empresariales híbridos (On-Premise y Cloud).
 
 
 
-\### Core Technologies
+\---
 
 
 
-\* Linux Administration
-
-\* Microsoft Azure
-
-\* Kubernetes (AKS)
-
-\* Docker
-
-\* Ansible
-
-\* PowerShell
-
-\* VMware vSphere
-
-\* Hyper-V
-
-\* Veeam Backup \& Replication
-
-\* Infrastructure Monitoring
+\## 🚀 Tecnologías Principales
 
 
 
-\### Areas of Expertise
+| Área                  | Tecnologías                        |
+
+| --------------------- | ---------------------------------- |
+
+| Cloud                 | Microsoft Azure                    |
+
+| Contenedores          | Docker, Kubernetes (AKS)           |
+
+| Automatización        | Ansible, PowerShell, Bash          |
+
+| Virtualización        | VMware vSphere, Hyper-V            |
+
+| Backup y Recuperación | Veeam Backup \& Replication         |
+
+| Sistemas Operativos   | Linux, Windows Server              |
+
+| Observabilidad        | Monitoreo, Métricas y Alertamiento |
 
 
 
-\* Infrastructure Operations
-
-\* Cloud Administration
-
-\* Infrastructure Automation
-
-\* Kubernetes Operations
-
-\* Backup \& Recovery
-
-\* Monitoring \& Observability
-
-\* Disaster Recovery
+\---
 
 
 
-\### Current Focus
+\## 💼 Lo que hago
+
+
+
+\* Administración de infraestructura empresarial
+
+\* Automatización de tareas operativas
+
+\* Gestión de plataformas Cloud e híbridas
+
+\* Implementación de Backup y Disaster Recovery
+
+\* Monitoreo de servicios e infraestructura
+
+\* Administración de Kubernetes y contenedores
+
+
+
+\---
+
+
+
+\## 📚 Actualmente Aprendiendo
 
 
 
@@ -70,9 +78,59 @@ Infrastructure Engineer with hands-on experience operating, monitoring and autom
 
 \* Site Reliability Engineering (SRE)
 
+\* Infrastructure as Code (IaC)
 
 
-\### Featured Projects
+
+\---
+
+
+
+\## 🎯 Objetivos Profesionales
+
+
+
+\* Cloud Engineering
+
+\* DevOps Engineering
+
+\* Site Reliability Engineering
+
+\* Automatización de Infraestructura
+
+\* Observabilidad
+
+
+
+\---
+
+
+
+\## 💡 Filosofía
+
+
+
+> Automatiza lo repetitivo.
+
+>
+
+> Monitorea lo importante.
+
+>
+
+> Documenta lo necesario.
+
+>
+
+> Prepárate siempre para la recuperación.
+
+
+
+\---
+
+
+
+\## 📂 Próximos Laboratorios
 
 
 
@@ -82,29 +140,9 @@ Infrastructure Engineer with hands-on experience operating, monitoring and autom
 
 \* Terraform Azure Infrastructure
 
-\* Docker Homelab
-
 \* Kubernetes Operations Lab
 
 \* Observability Stack
-
-
-
-\### Professional Philosophy
-
-
-
-Automate repetitive tasks.
-
-Monitor everything.
-
-Document what matters.
-
-Always be prepared for recovery.
-
-
-
-Always learning. Always automating.
 
 
 
