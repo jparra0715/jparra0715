@@ -1,148 +1,44 @@
-\# 👋 Hola, soy Jaime Parra
+# 👋 Jaime Parra | Infrastructure | Cloud | Automatizacion | Linux
 
+> "Automatiza lo repetitivo, monitorea lo importante, documenta lo necesario."
 
+Bienvenido a mi laboratorio personal. Este repositorio documenta mis experimentos, automatizaciones, scripts y configuraciones de infraestructura. Aquí es donde pruebo nuevas implementaciones antes de llevarlas a entornos productivos.
 
-\## Ingeniero de Infraestructura | Azure | Linux | Kubernetes | Automatización
+---
 
+## 🛠️ Stack de Laboratorio
+Mi enfoque actual se centra en IaC, automatización y seguridad.
 
+| Categoría | Tecnologías |
+| :--- | :--- |
+| **Cloud & IaC** | Azure, Terraform, Azure CLI |
+| **Automatización** | Ansible, AWX, PowerShell, Bash |
+| **Sistemas & Virtualización** | Linux, Proxmox, VMware, Hyper-V, Windows Server |
+| **Observabilidad** | Prometheus, Grafana |
+| **Contenedores** | Docker, Kubernetes (AKS) |
+| **Backup & Storage** | Veeam, HPE StoreOnce, Storage Account Azure |
 
-Profesional de infraestructura con experiencia en administración, monitoreo y automatización de entornos empresariales híbridos (On-Premise y Cloud).
+---
 
+## 🚀 Enfoque Actual (Roadmap de Aprendizaje)
+Actualmente estoy profundizando en:
+* 🏗️ **Terraform:** Estandarización de despliegue de recursos en Azure.
+* 🤖 **Ansible:** Optimización de inventarios dinámicos y hardening de sistemas.
+* 🛡️ **SRE & Security:** Hardening de protocolos (SMB/SSL) y remediación de vulnerabilidades.
+* 📊 **Observabilidad:** Construcción de dashboards para métricas de infraestructura.
 
+---
 
-\---
+## 📂 Estructura del Repositorio
+* `/ansible` - Playbooks, roles y configuraciones de AWX.
+* `/terraform` - Infraestructura como código para despliegues de Azure.
+* `/scripts` - Herramientas de automatización en Bash y PowerShell.
+* `/docs` - Notas técnicas y bitácoras de los laboratorios.
 
+---
 
+## 💡 Sobre mí
+Como Senior Infrastructure Specialist, mi día a día es mantener la resiliencia de los sistemas. Este espacio es mi **"Sandbox"**, donde aplico metodologías SRE para hacer que la infraestructura sea más eficiente y segura.
 
-\## 🚀 Tecnologías Principales
-
-
-
-| Área                  | Tecnologías                        |
-
-| --------------------- | ---------------------------------- |
-
-| Cloud                 | Microsoft Azure                    |
-
-| Contenedores          | Docker, Kubernetes (AKS)           |
-
-| Automatización        | Ansible, PowerShell, Bash          |
-
-| Virtualización        | VMware vSphere, Hyper-V            |
-
-| Backup y Recuperación | Veeam Backup \& Replication         |
-
-| Sistemas Operativos   | Linux, Windows Server              |
-
-| Observabilidad        | Monitoreo, Métricas y Alertamiento |
-
-
-
-\---
-
-
-
-\## 💼 Lo que hago
-
-
-
-\* Administración de infraestructura empresarial
-
-\* Automatización de tareas operativas
-
-\* Gestión de plataformas Cloud e híbridas
-
-\* Implementación de Backup y Disaster Recovery
-
-\* Monitoreo de servicios e infraestructura
-
-\* Administración de Kubernetes y contenedores
-
-
-
-\---
-
-
-
-\## 📚 Actualmente Aprendiendo
-
-
-
-\* Terraform
-
-\* GitHub Actions
-
-\* Prometheus
-
-\* Grafana
-
-\* Site Reliability Engineering (SRE)
-
-\* Infrastructure as Code (IaC)
-
-
-
-\---
-
-
-
-\## 🎯 Objetivos Profesionales
-
-
-
-\* Cloud Engineering
-
-\* DevOps Engineering
-
-\* Site Reliability Engineering
-
-\* Automatización de Infraestructura
-
-\* Observabilidad
-
-
-
-\---
-
-
-
-\## 💡 Filosofía
-
-
-
-> Automatiza lo repetitivo.
-
->
-
-> Monitorea lo importante.
-
->
-
-> Documenta lo necesario.
-
->
-
-> Prepárate siempre para la recuperación.
-
-
-
-\---
-
-
-
-\## 📂 Próximos Laboratorios
-
-
-
-\* Linux Administration Lab
-
-\* Ansible Automation Lab
-
-\* Terraform Azure Infrastructure
-
-\* Kubernetes Operations Lab
-
-\* Observability Stack
-
-
-
+---
+*Construyendo soluciones sólidas, un commit a la vez.*
